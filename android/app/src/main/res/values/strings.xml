@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aurum Poses</string>
+    <string name="home_title">Pose Guide</string>
+    <string name="home_subtitle">Find inspiration for your next photoshoot</string>
+    <string name="favorites_tab">Favorites</string>
+    <string name="poses_tab">All Poses</string>
+
+    <!-- Categories -->
+    <string name="category_all">All</string>
+    <string name="category_solo_standing">Solo Standing</string>
+    <string name="category_solo_sitting">Solo Sitting</string>
+    <string name="category_portrait">Portrait</string>
+    <string name="category_couples">Couples</string>
+    <string name="category_group">Group</string>
+
+    <!-- Difficulties -->
+    <string name="difficulty_easy">Easy</string>
+    <string name="difficulty_medium">Medium</string>
+    <string name="difficulty_hard">Hard</string>
+
+    <!-- Detail Screen -->
+    <string name="pose_detail_title">Pose Detail</string>
+    <string name="cues_title">Pose Cues</string>
+    <string name="cue_feet_label">Feet &amp; Stance</string>
+    <string name="cue_hands_label">Hands &amp; Arms</string>
+    <string name="cue_head_label">Head &amp; Gaze</string>
+    <string name="photographer_tip_title">Photographer Tip</string>
+    <string name="camera_height_label">Height</string>
+    <string name="camera_lens_label">Lens</string>
+    <string name="camera_orientation_label">Orientation</string>
+    <string name="use_this_pose">Use this pose</string>
+    <string name="add_to_favorites">Favorite</string>
+    <string name="remove_from_favorites">Favorited</string>
+    <string name="no_favorites_title">No favorites yet</string>
+    <string name="no_favorites_subtitle">Tap the heart icon on any pose to save it to your photoshoot list.</string>
+
+    <!-- Camera Screen -->
+    <string name="camera_title">Live Coach</string>
+    <string name="camera_permission_title">Camera Permission Required</string>
+    <string name="camera_permission_desc">Aurum Poses needs camera access to show your live preview and guide you with the pose skeleton overlay.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="toggle_grid">Grid</string>
+    <string name="grid_rule_of_thirds">Rule of Thirds</string>
+    <string name="grid_centered">Centered</string>
+    <string name="grid_off">Grid Off</string>
+    <string name="toggle_horizon">Level</string>
+    <string name="toggle_silhouette">Overlay</string>
+    <string name="toggle_timer">Timer</string>
+    <string name="timer_off">Off</string>
+    <string name="timer_3s">3s</string>
+    <string name="timer_5s">5s</string>
+    <string name="timer_10s">10s</string>
+    <string name="switch_camera">Flip Camera</string>
+    <string name="shutter_button">Take Photo</string>
+    <string name="level_aligned">LEVEL</string>
+    <string name="overlay_hint">Drag to move • Pinch to resize</string>
+    <string name="back">Back</string>
+
+    <!-- Review Screen -->
+    <string name="review_title">Review Photo</string>
+    <string name="save_to_gallery">Save to Gallery</string>
+    <string name="retake_photo">Retake</string>
+    <string name="share_photo">Share</string>
+    <string name="photo_saved_success">Photo saved to gallery</string>
+    <string name="photo_save_error">Failed to save photo</string>
+    <string name="share_chooser_title">Share Your Shot</string>
+
+    <!-- Cloud Coach -->
+    <string name="ask_coach">Ask Coach</string>
+    <string name="ask_coach_desc">Consult AI Coach</string>
+    <string name="coach_consent_title">AI Photo Coach</string>
+    <string name="coach_consent_message">Ask Coach sends a single downscaled snapshot (max 1024px) to Google Gemini to recommend the best matching pose and give instant framing and lighting tips.\n\nYour photo is processed in-memory and is never stored, retained, or shared.</string>
+    <string name="coach_consent_allow">Allow &amp; Continue</string>
+    <string name="coach_consent_cancel">Cancel</string>
+    <string name="coach_loading">Consulting AI Coach…</string>
+    <string name="coach_advice_title">Coach Feedback</string>
+    <string name="coach_recommended_pose">Recommended Pose</string>
+    <string name="coach_switch_pose">Switch to this pose</string>
+    <string name="coach_camera_fix">Angle &amp; Distance</string>
+    <string name="coach_lighting_fix">Lighting</string>
+    <string name="coach_offline_title">Offline</string>
+    <string name="coach_offline_message">Cloud Coach requires an internet connection. Please connect to Wi-Fi or mobile data.</string>
+    <string name="coach_timeout_title">Request Timed Out</string>
+    <string name="coach_timeout_message">The coaching request took too long. Please try again.</string>
+    <string name="coach_error_title">Coaching Unavailable</string>
+    <string name="coach_api_key_title">Gemini API Key</string>
+    <string name="coach_api_key_message">Enter your Google Gemini API key to enable on-demand Cloud Coaching (or provide GEMINI_API_KEY as a build secret).</string>
+    <string name="coach_save_key">Save Key</string>
+    <string name="close">Close</string>
+</resources>

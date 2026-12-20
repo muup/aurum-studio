@@ -1,0 +1,19 @@
+{
+  "name": "Aurum — Male Poses for Instagram",
+  "short_name": "Aurum Poses",
+  "description": "Camera-ready male poses for Instagram, featuring hand placement cues, angles, and aesthetic captions.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F0D0A",
+  "theme_color": "#0F0D0A",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["lifestyle", "photography", "social"]
+}

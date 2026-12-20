@@ -1,0 +1,8 @@
+spaces
+torch
+torchvision
+diffusers
+transformers
+accelerate
+pillow
+gradio

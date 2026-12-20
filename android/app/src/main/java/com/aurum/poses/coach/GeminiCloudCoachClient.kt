@@ -1,0 +1,152 @@
+package com.aurum.poses.coach
+
+import android.util.Base64
+import com.aurum.poses.model.Pose
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import okhttp3.MediaType.Companion.toMediaType
+import okhttp3.OkHttpClient
+import okhttp3.Request
+import okhttp3.RequestBody.Companion.toRequestBody
+import org.json.JSONArray
+import org.json.JSONObject
+import java.io.IOException
+import java.net.ConnectException
+import java.net.SocketTimeoutException
+import java.net.UnknownHostException
+import java.util.concurrent.TimeUnit
+
+/**
+ * Cloud coach client connecting to Google Gemini Multimodal API via OkHttp.
+ * Strictly operates on-demand, sending one downscaled frame without storage or tracking.
+ */
+class GeminiCloudCoachClient(
+    private val client: OkHttpClient = OkHttpClient.Builder()
+        .connectTimeout(15, TimeUnit.SECONDS)
+        .readTimeout(20, TimeUnit.SECONDS)
+        .writeTimeout(20, TimeUnit.SECONDS)
+        .build(),
+    private val apiBaseUrl: String = "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent"
+) : CloudCoachClient {
+
+    override suspend fun requestAdvice(
+        jpegBytes: ByteArray,
+        currentPose: Pose?,
+        allPoses: List<Pose>,
+        apiKey: String
+    ): CloudCoachResult = withContext(Dispatchers.IO) {
+        if (apiKey.isBlank()) {
+            return@withContext CloudCoachResult.NeedsApiKey
+        }
+
+        try {
+            val base64Image = Base64.encodeToString(jpegBytes, Base64.NO_WRAP)
+
+            // Build concise pose catalog for the prompt
+            val poseCatalog = allPoses.take(20).joinToString(", ") { "${it.id}: \"${it.name}\"" }
+            val currentPoseInfo = if (currentPose != null) {
+                "Current target pose is '${currentPose.name}' (id: ${currentPose.id})."
+            } else {
+                "No target pose currently selected."
+            }
+
+            val prompt = """
+                You are an expert photography director and posing coach. Analyze the composition, subject posture, camera distance, angle, and lighting in this photo.
+                $currentPoseInfo
+                Pose library: [$poseCatalog].
+                
+                Respond in valid JSON only with keys:
+                - "recommended_pose_id": the id of the best pose from the library for this scene
+                - "angle_or_distance_fix": one specific camera angle or distance adjustment
+                - "lighting_fix": one specific lighting adjustment
+                - "summary": one concise coaching tip
+                The entire response must be under 60 words.
+            """.trimIndent()
+
+            val requestJson = JSONObject().apply {
+                val contents = JSONArray().apply {
+                    val contentObj = JSONObject().apply {
+                        val parts = JSONArray().apply {
+                            // Text prompt
+                            put(JSONObject().apply { put("text", prompt) })
+                            // Image part
+                            put(JSONObject().apply {
+                                put("inline_data", JSONObject().apply {
+                                    put("mime_type", "image/jpeg")
+                                    put("data", base64Image)
+                                })
+                            })
+                        }
+                        put("parts", parts)
+                    }
+                    put(contentObj)
+                }
+                put("contents", contents)
+                put("generationConfig", JSONObject().apply {
+                    put("response_mime_type", "application/json")
+                    put("temperature", 0.4)
+                })
+            }
+
+            val url = if (apiBaseUrl.contains("?")) "$apiBaseUrl&key=$apiKey" else "$apiBaseUrl?key=$apiKey"
+
+            val requestBody = requestJson.toString().toRequestBody("application/json; charset=utf-8".toMediaType())
+            val request = Request.Builder()
+                .url(url)
+                .post(requestBody)
+                .build()
+
+            val response = client.newCall(request).execute()
+            val responseBody = response.body?.string() ?: ""
+
+            if (!response.isSuccessful) {
+                val errorMsg = try {
+                    val errorJson = JSONObject(responseBody)
+                    errorJson.optJSONObject("error")?.optString("message") ?: "Server returned error ${response.code}"
+                } catch (e: Exception) {
+                    "Request failed (${response.code})"
+                }
+                return@withContext CloudCoachResult.Error(errorMsg)
+            }
+
+            // Parse response
+            val root = JSONObject(responseBody)
+            val candidates = root.optJSONArray("candidates")
+            if (candidates == null || candidates.length() == 0) {
+                return@withContext CloudCoachResult.Error("No advice generated by model")
+            }
+
+            val candidate = candidates.getJSONObject(0)
+            val parts = candidate.getJSONObject("content").getJSONArray("parts")
+            val textOutput = parts.getJSONObject(0).getString("text")
+
+            val jsonAdvice = JSONObject(textOutput)
+            val recommendedPoseId = jsonAdvice.optString("recommended_pose_id", currentPose?.id ?: "solo_stand_01")
+            val angleOrDistanceFix = jsonAdvice.optString("angle_or_distance_fix", "Keep camera at eye level")
+            val lightingFix = jsonAdvice.optString("lighting_fix", "Face toward soft light")
+            val summary = jsonAdvice.optString("summary", "Align shoulders and relax for a natural shot.")
+
+            val recommendedName = allPoses.find { it.id == recommendedPoseId }?.name ?: recommendedPoseId
+
+            CloudCoachResult.Success(
+                CloudCoachAdvice(
+                    recommendedPoseId = recommendedPoseId,
+                    recommendedPoseName = recommendedName,
+                    angleOrDistanceFix = angleOrDistanceFix,
+                    lightingFix = lightingFix,
+                    summary = summary
+                )
+            )
+        } catch (e: UnknownHostException) {
+            CloudCoachResult.Offline
+        } catch (e: ConnectException) {
+            CloudCoachResult.Offline
+        } catch (e: SocketTimeoutException) {
+            CloudCoachResult.Timeout
+        } catch (e: IOException) {
+            CloudCoachResult.Error(e.message ?: "Network error occurred")
+        } catch (e: Exception) {
+            CloudCoachResult.Error(e.message ?: "Failed to process coach advice")
+        }
+    }
+}

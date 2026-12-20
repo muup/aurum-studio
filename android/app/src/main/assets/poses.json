@@ -1,0 +1,2443 @@
+[
+  {
+    "id": "solo_stand_01",
+    "name": "Weight shift",
+    "category": "solo_standing",
+    "difficulty": "easy",
+    "people": 1,
+    "silhouette": "solo_stand_01",
+    "cues": [
+      "Shift 80% of your weight to the back foot",
+      "Slip one thumb loosely into your front pocket",
+      "Turn your chin 15 degrees and gaze past the camera"
+    ],
+    "camera": {
+      "height": "chest",
+      "lens": "2x",
+      "orientation": "portrait"
+    },
+    "skeletons": [
+      {
+        "head": [
+          0.48,
+          0.12
+        ],
+        "nose": [
+          0.54,
+          0.13
+        ],
+        "neck": [
+          0.49,
+          0.2
+        ],
+        "left_shoulder": [
+          0.42,
+          0.24
+        ],
+        "right_shoulder": [
+          0.56,
+          0.22
+        ],
+        "left_elbow": [
+          0.37,
+          0.37
+        ],
+        "right_elbow": [
+          0.59,
+          0.36
+        ],
+        "left_wrist": [
+          0.44,
+          0.49
+        ],
+        "right_wrist": [
+          0.58,
+          0.49
+        ],
+        "left_hip": [
+          0.44,
+          0.5
+        ],
+        "right_hip": [
+          0.53,
+          0.48
+        ],
+        "left_knee": [
+          0.43,
+          0.7
+        ],
+        "right_knee": [
+          0.55,
+          0.7
+        ],
+        "left_ankle": [
+          0.42,
+          0.9
+        ],
+        "right_ankle": [
+          0.56,
+          0.9
+        ]
+      }
+    ],
+    "stance": "standing",
+    "needsProp": "none",
+    "framing": "full_body",
+    "spaceNeeded": "small",
+    "setting": "any",
+    "orientation": "portrait"
+  },
+  {
+    "id": "solo_stand_02",
+    "name": "Walk toward camera",
+    "category": "solo_standing",
+    "difficulty": "easy",
+    "people": 1,
+    "silhouette": "solo_stand_02",
+    "cues": [
+      "Step forward smoothly in slow motion",
+      "Let both arms swing naturally with bent elbows",
+      "Keep chin slightly down and eyes forward"
+    ],
+    "camera": {
+      "height": "waist",
+      "lens": "2x",
+      "orientation": "portrait"
+    },
+    "skeletons": [
+      {
+        "head": [
+          0.5,
+          0.12
+        ],
+        "nose": [
+          0.5,
+          0.08
+        ],
+        "neck": [
+          0.5,
+          0.2
+        ],
+        "left_shoulder": [
+          0.42,
+          0.24
+        ],
+        "right_shoulder": [
+          0.58,
+          0.24
+        ],
+        "left_elbow": [
+          0.36,
+          0.37
+        ],
+        "right_elbow": [
+          0.63,
+          0.36
+        ],
+        "left_wrist": [
+          0.35,
+          0.49
+        ],
+        "right_wrist": [
+          0.59,
+          0.46
+        ],
+        "left_hip": [
+          0.46,
+          0.5
+        ],
+        "right_hip": [
+          0.54,
+          0.5
+        ],
+        "left_knee": [
+          0.46,
+          0.68
+        ],
+        "right_knee": [
+          0.56,
+          0.73
+        ],
+        "left_ankle": [
+          0.45,
+          0.92
+        ],
+        "right_ankle": [
+          0.6,
+          0.86
+        ]
+      }
+    ],
+    "stance": "standing",
+    "needsProp": "none",
+    "framing": "full_body",
+    "spaceNeeded": "large",
+    "setting": "outdoor",
+    "orientation": "portrait"
+  },
+  {
+    "id": "solo_stand_03",
+    "name": "Over-the-shoulder",
+    "category": "solo_standing",
+    "difficulty": "medium",
+    "people": 1,
+    "silhouette": "solo_stand_03",
+    "cues": [
+      "Turn your body 45 degrees away from camera",
+      "Drop your shoulders and tuck one hand in pocket",
+      "Turn your chin back over your shoulder toward lens"
+    ],
+    "camera": {
+      "height": "chest",
+      "lens": "3x",
+      "orientation": "portrait"
+    },
+    "skeletons": [
+      {
+        "head": [
+          0.49,
+          0.12
+        ],
+        "nose": [
+          0.55,
+          0.12
+        ],
+        "neck": [
+          0.48,
+          0.2
+        ],
+        "left_shoulder": [
+          0.4,
+          0.24
+        ],
+        "right_shoulder": [
+          0.54,
+          0.23
+        ],
+        "left_elbow": [
+          0.36,
+          0.37
+        ],
+        "right_elbow": [
+          0.58,
+          0.36
+        ],
+        "left_wrist": [
+          0.36,
+          0.5
+        ],
+        "right_wrist": [
+          0.52,
+          0.48
+        ],
+        "left_hip": [
+          0.43,
+          0.5
+        ],
+        "right_hip": [
+          0.52,
+          0.49
+        ],
+        "left_knee": [
+          0.42,
+          0.7
+        ],
+        "right_knee": [
+          0.53,
+          0.7
+        ],
+        "left_ankle": [
+          0.41,
+          0.9
+        ],
+        "right_ankle": [
+          0.54,
+          0.9
+        ],
+        "is_back_facing": true
+      }
+    ],
+    "stance": "standing",
+    "needsProp": "none",
+    "framing": "half_body",
+    "spaceNeeded": "small",
+    "setting": "any",
+    "orientation": "portrait"
+  },
+  {
+    "id": "solo_stand_04",
+    "name": "Hair touch",
+    "category": "solo_standing",
+    "difficulty": "medium",
+    "people": 1,
+    "silhouette": "solo_stand_04",
+    "cues": [
+      "Shift weight onto your back leg",
+      "Bring hand up casually to touch your hair",
+      "Tilt chin slightly away from your raised arm"
+    ],
+    "camera": {
+      "height": "eye",
+      "lens": "2x",
+      "orientation": "portrait"
+    },
+    "skeletons": [
+      {
+        "head": [
+          0.48,
+          0.12
+        ],
+        "nose": [
+          0.43,
+          0.13
+        ],
+        "neck": [
+          0.48,
+          0.2
+        ],
+        "left_shoulder": [
+          0.4,
+          0.24
+        ],
+        "right_shoulder": [
+          0.56,
+          0.22
+        ],
+        "left_elbow": [
+          0.36,
+          0.37
+        ],
+        "right_elbow": [
+          0.64,
+          0.25
+        ],
+        "left_wrist": [
+          0.38,
+          0.5
+        ],
+        "right_wrist": [
+          0.53,
+          0.12
+        ],
+        "left_hip": [
+          0.44,
+          0.5
+        ],
+        "right_hip": [
+          0.54,
+          0.48
+        ],
+        "left_knee": [
+          0.43,
+          0.7
+        ],
+        "right_knee": [
+          0.55,
+          0.7
+        ],
+        "left_ankle": [
+          0.43,
+          0.9
+        ],
+        "right_ankle": [
+          0.56,
+          0.9
+        ]
+      }
+    ],
+    "stance": "standing",
+    "needsProp": "none",
+    "framing": "half_body",
+    "spaceNeeded": "small",
+    "setting": "any",
+    "orientation": "portrait"
+  },
+  {
+    "id": "solo_stand_05",
+    "name": "Lean on wall",
+    "category": "solo_standing",
+    "difficulty": "easy",
+    "people": 1,
+    "silhouette": "solo_stand_05",
+    "cues": [
+      "Cross your outside ankle loosely over the inside leg",
+      "Rest your shoulder and upper elbow gently on the wall",
+      "Look down and away with relaxed shoulders"
+    ],
+    "camera": {
+      "height": "waist",
+      "lens": "1x",
+      "orientation": "portrait"
+    },
+    "props": [
+      {
+        "start": [
+          0.3,
+          0.12
+        ],
+        "end": [
+          0.3,
+          0.94
+        ]
+      },
+      {
+        "start": [
+          0.22,
+          0.92
+        ],
+        "end": [
+          0.8,
+          0.92
+        ]
+      }
+    ],
+    "skeletons": [
+      {
+        "head": [
+          0.39,
+          0.14
+        ],
+        "nose": [
+          0.45,
+          0.14
+        ],
+        "neck": [
+          0.38,
+          0.22
+        ],
+        "left_shoulder": [
+          0.32,
+          0.26
+        ],
+        "right_shoulder": [
+          0.47,
+          0.25
+        ],
+        "left_elbow": [
+          0.3,
+          0.36
+        ],
+        "right_elbow": [
+          0.52,
+          0.37
+        ],
+        "left_wrist": [
+          0.34,
+          0.47
+        ],
+        "right_wrist": [
+          0.47,
+          0.48
+        ],
+        "left_hip": [
+          0.4,
+          0.52
+        ],
+        "right_hip": [
+          0.49,
+          0.51
+        ],
+        "left_knee": [
+          0.43,
+          0.72
+        ],
+        "right_knee": [
+          0.5,
+          0.72
+        ],
+        "left_ankle": [
+          0.46,
+          0.9
+        ],
+        "right_ankle": [
+          0.54,
+          0.92
+        ]
+      }
+    ],
+    "stance": "standing",
+    "needsProp": "wall",
+    "framing": "full_body",
+    "spaceNeeded": "small",
+    "setting": "any",
+    "orientation": "portrait"
+  },
+  {
+    "id": "solo_stand_06",
+    "name": "Jacket adjust",
+    "category": "solo_standing",
+    "difficulty": "medium",
+    "people": 1,
+    "silhouette": "solo_stand_06",
+    "cues": [
+      "Stand with feet shoulder-width apart at 30°",
+      "Grip both jacket lapels with elbows bent outward",
+      "Square your shoulders and look slightly off-center"
+    ],
+    "camera": {
+      "height": "chest",
+      "lens": "2x",
+      "orientation": "portrait"
+    },
+    "skeletons": [
+      {
+        "head": [
+          0.5,
+          0.12
+        ],
+        "nose": [
+          0.55,
+          0.13
+        ],
+        "neck": [
+          0.5,
+          0.2
+        ],
+        "left_shoulder": [
+          0.42,
+          0.24
+        ],
+        "right_shoulder": [
+          0.57,
+          0.22
+        ],
+        "left_elbow": [
+          0.35,
+          0.35
+        ],
+        "right_elbow": [
+          0.64,
+          0.34
+        ],
+        "left_wrist": [
+          0.46,
+          0.32
+        ],
+        "right_wrist": [
+          0.54,
+          0.32
+        ],
+        "left_hip": [
+          0.45,
+          0.5
+        ],
+        "right_hip": [
+          0.54,
+          0.49
+        ],
+        "left_knee": [
+          0.44,
+          0.7
+        ],
+        "right_knee": [
+          0.56,
+          0.7
+        ],
+        "left_ankle": [
+          0.43,
+          0.9
+        ],
+        "right_ankle": [
+          0.57,
+          0.9
+        ]
+      }
+    ],
+    "stance": "standing",
+    "needsProp": "none",
+    "framing": "half_body",
+    "spaceNeeded": "small",
+    "setting": "any",
+    "orientation": "portrait"
+  },
+  {
+    "id": "solo_sit_01",
+    "name": "Steps or ledge",
+    "category": "solo_sitting",
+    "difficulty": "easy",
+    "people": 1,
+    "silhouette": "solo_sit_01",
+    "cues": [
+      "Place one foot on lower step, rest other on ground",
+      "Rest elbow on the raised knee, hand loose",
+      "Lean forward slightly from the hips"
+    ],
+    "camera": {
+      "height": "low",
+      "lens": "2x",
+      "orientation": "portrait"
+    },
+    "props": [
+      {
+        "start": [
+          0.26,
+          0.56
+        ],
+        "end": [
+          0.65,
+          0.56
+        ]
+      },
+      {
+        "start": [
+          0.65,
+          0.56
+        ],
+        "end": [
+          0.65,
+          0.74
+        ]
+      },
+      {
+        "start": [
+          0.55,
+          0.74
+        ],
+        "end": [
+          0.85,
+          0.74
+        ]
+      },
+      {
+        "start": [
+          0.85,
+          0.74
+        ],
+        "end": [
+          0.85,
+          0.9
+        ]
+      },
+      {
+        "start": [
+          0.2,
+          0.9
+        ],
+        "end": [
+          0.9,
+          0.9
+        ]
+      }
+    ],
+    "skeletons": [
+      {
+        "head": [
+          0.45,
+          0.2
+        ],
+        "nose": [
+          0.51,
+          0.21
+        ],
+        "neck": [
+          0.45,
+          0.29
+        ],
+        "left_shoulder": [
+          0.37,
+          0.33
+        ],
+        "right_shoulder": [
+          0.53,
+          0.32
+        ],
+        "left_elbow": [
+          0.35,
+          0.44
+        ],
+        "right_elbow": [
+          0.57,
+          0.48
+        ],
+        "left_wrist": [
+          0.4,
+          0.53
+        ],
+        "right_wrist": [
+          0.52,
+          0.42
+        ],
+        "left_hip": [
+          0.42,
+          0.55
+        ],
+        "right_hip": [
+          0.52,
+          0.55
+        ],
+        "left_knee": [
+          0.44,
+          0.72
+        ],
+        "right_knee": [
+          0.57,
+          0.54
+        ],
+        "left_ankle": [
+          0.45,
+          0.9
+        ],
+        "right_ankle": [
+          0.65,
+          0.74
+        ]
+      }
+    ],
+    "stance": "sitting",
+    "needsProp": "steps",
+    "framing": "full_body",
+    "spaceNeeded": "medium",
+    "setting": "outdoor",
+    "orientation": "portrait"
+  },
+  {
+    "id": "solo_sit_02",
+    "name": "Chair, relaxed",
+    "category": "solo_sitting",
+    "difficulty": "easy",
+    "people": 1,
+    "silhouette": "solo_sit_02",
+    "cues": [
+      "Sit back with one leg extended and one bent forward",
+      "Drape one arm over the chair backrest",
+      "Angle torso at 30 degrees to the lens"
+    ],
+    "camera": {
+      "height": "eye",
+      "lens": "2x",
+      "orientation": "portrait"
+    },
+    "props": [
+      {
+        "start": [
+          0.33,
+          0.32
+        ],
+        "end": [
+          0.33,
+          0.6
+        ]
+      },
+      {
+        "start": [
+          0.3,
+          0.6
+        ],
+        "end": [
+          0.66,
+          0.6
+        ]
+      },
+      {
+        "start": [
+          0.64,
+          0.6
+        ],
+        "end": [
+          0.64,
+          0.9
+        ]
+      },
+      {
+        "start": [
+          0.33,
+          0.6
+        ],
+        "end": [
+          0.33,
+          0.9
+        ]
+      }
+    ],
+    "skeletons": [
+      {
+        "head": [
+          0.38,
+          0.22
+        ],
+        "nose": [
+          0.44,
+          0.23
+        ],
+        "neck": [
+          0.39,
+          0.31
+        ],
+        "left_shoulder": [
+          0.33,
+          0.35
+        ],
+        "right_shoulder": [
+          0.49,
+          0.34
+        ],
+        "left_elbow": [
+          0.32,
+          0.44
+        ],
+        "right_elbow": [
+          0.53,
+          0.46
+        ],
+        "left_wrist": [
+          0.31,
+          0.53
+        ],
+        "right_wrist": [
+          0.54,
+          0.57
+        ],
+        "left_hip": [
+          0.38,
+          0.59
+        ],
+        "right_hip": [
+          0.47,
+          0.59
+        ],
+        "left_knee": [
+          0.52,
+          0.61
+        ],
+        "right_knee": [
+          0.62,
+          0.62
+        ],
+        "left_ankle": [
+          0.52,
+          0.88
+        ],
+        "right_ankle": [
+          0.64,
+          0.88
+        ]
+      }
+    ],
+    "stance": "sitting",
+    "needsProp": "seat",
+    "framing": "full_body",
+    "spaceNeeded": "medium",
+    "setting": "indoor",
+    "orientation": "portrait"
+  },
+  {
+    "id": "solo_sit_03",
+    "name": "Ground legs crossed",
+    "category": "solo_sitting",
+    "difficulty": "medium",
+    "people": 1,
+    "silhouette": "solo_sit_03",
+    "cues": [
+      "Cross your legs naturally on the ground",
+      "Rest wrists loosely over each knee",
+      "Keep spine elongated and chin level"
+    ],
+    "camera": {
+      "height": "low",
+      "lens": "1x",
+      "orientation": "portrait"
+    },
+    "skeletons": [
+      {
+        "head": [
+          0.5,
+          0.26
+        ],
+        "nose": [
+          0.5,
+          0.22
+        ],
+        "neck": [
+          0.5,
+          0.35
+        ],
+        "left_shoulder": [
+          0.4,
+          0.39
+        ],
+        "right_shoulder": [
+          0.6,
+          0.39
+        ],
+        "left_elbow": [
+          0.34,
+          0.52
+        ],
+        "right_elbow": [
+          0.66,
+          0.52
+        ],
+        "left_wrist": [
+          0.33,
+          0.72
+        ],
+        "right_wrist": [
+          0.67,
+          0.72
+        ],
+        "left_hip": [
+          0.44,
+          0.65
+        ],
+        "right_hip": [
+          0.56,
+          0.65
+        ],
+        "left_knee": [
+          0.3,
+          0.75
+        ],
+        "right_knee": [
+          0.7,
+          0.75
+        ],
+        "left_ankle": [
+          0.53,
+          0.82
+        ],
+        "right_ankle": [
+          0.47,
+          0.82
+        ]
+      }
+    ],
+    "stance": "sitting",
+    "needsProp": "none",
+    "framing": "full_body",
+    "spaceNeeded": "medium",
+    "setting": "any",
+    "orientation": "portrait"
+  },
+  {
+    "id": "solo_sit_04",
+    "name": "Crouch",
+    "category": "solo_sitting",
+    "difficulty": "hard",
+    "people": 1,
+    "silhouette": "solo_sit_04",
+    "cues": [
+      "Drop into a deep athletic squat on ball of one foot",
+      "Rest your left elbow over the raised knee",
+      "Tilt chin slightly down and look straight at lens"
+    ],
+    "camera": {
+      "height": "ground",
+      "lens": "1x",
+      "orientation": "portrait"
+    },
+    "skeletons": [
+      {
+        "head": [
+          0.5,
+          0.24
+        ],
+        "nose": [
+          0.5,
+          0.2
+        ],
+        "neck": [
+          0.5,
+          0.34
+        ],
+        "left_shoulder": [
+          0.4,
+          0.38
+        ],
+        "right_shoulder": [
+          0.6,
+          0.38
+        ],
+        "left_elbow": [
+          0.38,
+          0.48
+        ],
+        "right_elbow": [
+          0.56,
+          0.58
+        ],
+        "left_wrist": [
+          0.4,
+          0.58
+        ],
+        "right_wrist": [
+          0.54,
+          0.78
+        ],
+        "left_hip": [
+          0.46,
+          0.62
+        ],
+        "right_hip": [
+          0.54,
+          0.62
+        ],
+        "left_knee": [
+          0.38,
+          0.5
+        ],
+        "right_knee": [
+          0.64,
+          0.56
+        ],
+        "left_ankle": [
+          0.4,
+          0.86
+        ],
+        "right_ankle": [
+          0.62,
+          0.86
+        ]
+      }
+    ],
+    "stance": "crouching",
+    "needsProp": "none",
+    "framing": "full_body",
+    "spaceNeeded": "small",
+    "setting": "any",
+    "orientation": "portrait"
+  },
+  {
+    "id": "portrait_01",
+    "name": "Chin on hand",
+    "category": "portrait",
+    "difficulty": "easy",
+    "people": 1,
+    "silhouette": "portrait_01",
+    "cues": [
+      "Keep neck elongated with relaxed shoulders",
+      "Rest side of jaw lightly against knuckles",
+      "Tilt head slightly toward the supporting hand"
+    ],
+    "camera": {
+      "height": "eye",
+      "lens": "3x",
+      "orientation": "portrait"
+    },
+    "skeletons": [
+      {
+        "head": [
+          0.5,
+          0.22
+        ],
+        "nose": [
+          0.5,
+          0.18
+        ],
+        "neck": [
+          0.5,
+          0.35
+        ],
+        "left_shoulder": [
+          0.35,
+          0.44
+        ],
+        "right_shoulder": [
+          0.65,
+          0.43
+        ],
+        "left_elbow": [
+          0.42,
+          0.65
+        ],
+        "right_elbow": [
+          0.68,
+          0.58
+        ],
+        "left_wrist": [
+          0.49,
+          0.32
+        ],
+        "right_wrist": [
+          0.65,
+          0.75
+        ],
+        "left_hip": [
+          0.42,
+          0.82
+        ],
+        "right_hip": [
+          0.58,
+          0.82
+        ],
+        "left_knee": [
+          0.42,
+          0.95
+        ],
+        "right_knee": [
+          0.58,
+          0.95
+        ],
+        "left_ankle": [
+          0.42,
+          0.98
+        ],
+        "right_ankle": [
+          0.58,
+          0.98
+        ]
+      }
+    ],
+    "stance": "sitting",
+    "needsProp": "none",
+    "framing": "half_body",
+    "spaceNeeded": "small",
+    "setting": "any",
+    "orientation": "portrait"
+  },
+  {
+    "id": "portrait_02",
+    "name": "Look away",
+    "category": "portrait",
+    "difficulty": "easy",
+    "people": 1,
+    "silhouette": "portrait_02",
+    "cues": [
+      "Rotate shoulders 30 degrees to the camera",
+      "Keep hands relaxed just out of frame",
+      "Turn your gaze 45 degrees toward key light"
+    ],
+    "camera": {
+      "height": "eye",
+      "lens": "3x",
+      "orientation": "portrait"
+    },
+    "skeletons": [
+      {
+        "head": [
+          0.48,
+          0.23
+        ],
+        "nose": [
+          0.56,
+          0.21
+        ],
+        "neck": [
+          0.48,
+          0.35
+        ],
+        "left_shoulder": [
+          0.38,
+          0.43
+        ],
+        "right_shoulder": [
+          0.62,
+          0.4
+        ],
+        "left_elbow": [
+          0.36,
+          0.62
+        ],
+        "right_elbow": [
+          0.66,
+          0.6
+        ],
+        "left_wrist": [
+          0.38,
+          0.8
+        ],
+        "right_wrist": [
+          0.64,
+          0.78
+        ],
+        "left_hip": [
+          0.43,
+          0.82
+        ],
+        "right_hip": [
+          0.57,
+          0.8
+        ],
+        "left_knee": [
+          0.43,
+          0.95
+        ],
+        "right_knee": [
+          0.57,
+          0.95
+        ],
+        "left_ankle": [
+          0.43,
+          0.98
+        ],
+        "right_ankle": [
+          0.57,
+          0.98
+        ]
+      }
+    ],
+    "stance": "sitting",
+    "needsProp": "seat",
+    "framing": "half_body",
+    "spaceNeeded": "small",
+    "setting": "indoor",
+    "orientation": "portrait"
+  },
+  {
+    "id": "portrait_03",
+    "name": "Laugh candid",
+    "category": "portrait",
+    "difficulty": "medium",
+    "people": 1,
+    "silhouette": "portrait_03",
+    "cues": [
+      "Stand comfortably and breathe out with a chuckle",
+      "Bring one hand casually to touch your collar",
+      "Tilt head slightly back as you laugh"
+    ],
+    "camera": {
+      "height": "chest",
+      "lens": "2x",
+      "orientation": "portrait"
+    },
+    "skeletons": [
+      {
+        "head": [
+          0.5,
+          0.22
+        ],
+        "nose": [
+          0.53,
+          0.17
+        ],
+        "neck": [
+          0.5,
+          0.34
+        ],
+        "left_shoulder": [
+          0.37,
+          0.42
+        ],
+        "right_shoulder": [
+          0.63,
+          0.4
+        ],
+        "left_elbow": [
+          0.36,
+          0.6
+        ],
+        "right_elbow": [
+          0.64,
+          0.55
+        ],
+        "left_wrist": [
+          0.38,
+          0.78
+        ],
+        "right_wrist": [
+          0.52,
+          0.46
+        ],
+        "left_hip": [
+          0.43,
+          0.8
+        ],
+        "right_hip": [
+          0.57,
+          0.8
+        ],
+        "left_knee": [
+          0.43,
+          0.95
+        ],
+        "right_knee": [
+          0.57,
+          0.95
+        ],
+        "left_ankle": [
+          0.43,
+          0.98
+        ],
+        "right_ankle": [
+          0.57,
+          0.98
+        ]
+      }
+    ],
+    "stance": "standing",
+    "needsProp": "none",
+    "framing": "half_body",
+    "spaceNeeded": "small",
+    "setting": "any",
+    "orientation": "portrait"
+  },
+  {
+    "id": "portrait_04",
+    "name": "Hands framing",
+    "category": "portrait",
+    "difficulty": "hard",
+    "people": 1,
+    "silhouette": "portrait_04",
+    "cues": [
+      "Stand tall with balanced weight",
+      "Bring both hands up naturally near collarbones",
+      "Look straight through lens with soft eyes"
+    ],
+    "camera": {
+      "height": "eye",
+      "lens": "3x",
+      "orientation": "portrait"
+    },
+    "skeletons": [
+      {
+        "head": [
+          0.5,
+          0.22
+        ],
+        "nose": [
+          0.5,
+          0.18
+        ],
+        "neck": [
+          0.5,
+          0.35
+        ],
+        "left_shoulder": [
+          0.36,
+          0.43
+        ],
+        "right_shoulder": [
+          0.64,
+          0.43
+        ],
+        "left_elbow": [
+          0.36,
+          0.58
+        ],
+        "right_elbow": [
+          0.64,
+          0.58
+        ],
+        "left_wrist": [
+          0.44,
+          0.36
+        ],
+        "right_wrist": [
+          0.56,
+          0.36
+        ],
+        "left_hip": [
+          0.43,
+          0.82
+        ],
+        "right_hip": [
+          0.57,
+          0.82
+        ],
+        "left_knee": [
+          0.43,
+          0.95
+        ],
+        "right_knee": [
+          0.57,
+          0.95
+        ],
+        "left_ankle": [
+          0.43,
+          0.98
+        ],
+        "right_ankle": [
+          0.57,
+          0.98
+        ]
+      }
+    ],
+    "stance": "standing",
+    "needsProp": "none",
+    "framing": "half_body",
+    "spaceNeeded": "small",
+    "setting": "any",
+    "orientation": "portrait"
+  },
+  {
+    "id": "couples_01",
+    "name": "Walking together",
+    "category": "couples",
+    "difficulty": "easy",
+    "people": 2,
+    "silhouette": "couples_01",
+    "cues": [
+      "Match your walking pace side by side",
+      "Hold hands or keep arms lightly brushing",
+      "Look at each other and share a smile"
+    ],
+    "camera": {
+      "height": "waist",
+      "lens": "2x",
+      "orientation": "portrait"
+    },
+    "skeletons": [
+      {
+        "head": [
+          0.38,
+          0.15
+        ],
+        "nose": [
+          0.42,
+          0.16
+        ],
+        "neck": [
+          0.38,
+          0.23
+        ],
+        "left_shoulder": [
+          0.3,
+          0.27
+        ],
+        "right_shoulder": [
+          0.45,
+          0.26
+        ],
+        "left_elbow": [
+          0.26,
+          0.39
+        ],
+        "right_elbow": [
+          0.47,
+          0.38
+        ],
+        "left_wrist": [
+          0.28,
+          0.51
+        ],
+        "right_wrist": [
+          0.48,
+          0.5
+        ],
+        "left_hip": [
+          0.34,
+          0.52
+        ],
+        "right_hip": [
+          0.42,
+          0.52
+        ],
+        "left_knee": [
+          0.33,
+          0.69
+        ],
+        "right_knee": [
+          0.44,
+          0.72
+        ],
+        "left_ankle": [
+          0.32,
+          0.9
+        ],
+        "right_ankle": [
+          0.46,
+          0.87
+        ]
+      },
+      {
+        "head": [
+          0.62,
+          0.18
+        ],
+        "nose": [
+          0.58,
+          0.19
+        ],
+        "neck": [
+          0.62,
+          0.26
+        ],
+        "left_shoulder": [
+          0.55,
+          0.3
+        ],
+        "right_shoulder": [
+          0.69,
+          0.3
+        ],
+        "left_elbow": [
+          0.53,
+          0.42
+        ],
+        "right_elbow": [
+          0.72,
+          0.42
+        ],
+        "left_wrist": [
+          0.52,
+          0.52
+        ],
+        "right_wrist": [
+          0.71,
+          0.53
+        ],
+        "left_hip": [
+          0.58,
+          0.54
+        ],
+        "right_hip": [
+          0.66,
+          0.54
+        ],
+        "left_knee": [
+          0.57,
+          0.71
+        ],
+        "right_knee": [
+          0.68,
+          0.73
+        ],
+        "left_ankle": [
+          0.56,
+          0.88
+        ],
+        "right_ankle": [
+          0.7,
+          0.89
+        ],
+        "is_secondary": true
+      }
+    ],
+    "stance": "standing",
+    "needsProp": "none",
+    "framing": "full_body",
+    "spaceNeeded": "large",
+    "setting": "outdoor",
+    "orientation": "portrait"
+  },
+  {
+    "id": "couples_02",
+    "name": "Forehead touch",
+    "category": "couples",
+    "difficulty": "medium",
+    "people": 2,
+    "silhouette": "couples_02",
+    "cues": [
+      "Stand close facing each other with feet touching",
+      "Rest hands on partner's waist and chest",
+      "Close eyes and touch foreheads gently"
+    ],
+    "camera": {
+      "height": "eye",
+      "lens": "2x",
+      "orientation": "portrait"
+    },
+    "skeletons": [
+      {
+        "head": [
+          0.43,
+          0.18
+        ],
+        "nose": [
+          0.48,
+          0.18
+        ],
+        "neck": [
+          0.42,
+          0.26
+        ],
+        "left_shoulder": [
+          0.35,
+          0.3
+        ],
+        "right_shoulder": [
+          0.47,
+          0.29
+        ],
+        "left_elbow": [
+          0.34,
+          0.42
+        ],
+        "right_elbow": [
+          0.48,
+          0.43
+        ],
+        "left_wrist": [
+          0.4,
+          0.52
+        ],
+        "right_wrist": [
+          0.52,
+          0.48
+        ],
+        "left_hip": [
+          0.39,
+          0.54
+        ],
+        "right_hip": [
+          0.46,
+          0.53
+        ],
+        "left_knee": [
+          0.4,
+          0.72
+        ],
+        "right_knee": [
+          0.46,
+          0.72
+        ],
+        "left_ankle": [
+          0.41,
+          0.9
+        ],
+        "right_ankle": [
+          0.45,
+          0.9
+        ]
+      },
+      {
+        "head": [
+          0.57,
+          0.2
+        ],
+        "nose": [
+          0.52,
+          0.2
+        ],
+        "neck": [
+          0.57,
+          0.28
+        ],
+        "left_shoulder": [
+          0.52,
+          0.32
+        ],
+        "right_shoulder": [
+          0.64,
+          0.33
+        ],
+        "left_elbow": [
+          0.51,
+          0.42
+        ],
+        "right_elbow": [
+          0.66,
+          0.44
+        ],
+        "left_wrist": [
+          0.46,
+          0.34
+        ],
+        "right_wrist": [
+          0.6,
+          0.52
+        ],
+        "left_hip": [
+          0.54,
+          0.56
+        ],
+        "right_hip": [
+          0.61,
+          0.56
+        ],
+        "left_knee": [
+          0.55,
+          0.73
+        ],
+        "right_knee": [
+          0.6,
+          0.73
+        ],
+        "left_ankle": [
+          0.55,
+          0.9
+        ],
+        "right_ankle": [
+          0.6,
+          0.9
+        ],
+        "is_secondary": true
+      }
+    ],
+    "stance": "standing",
+    "needsProp": "none",
+    "framing": "half_body",
+    "spaceNeeded": "small",
+    "setting": "any",
+    "orientation": "portrait"
+  },
+  {
+    "id": "couples_03",
+    "name": "Back hug",
+    "category": "couples",
+    "difficulty": "medium",
+    "people": 2,
+    "silhouette": "couples_03",
+    "cues": [
+      "Front partner leans back slightly against chest",
+      "Back partner wraps arms softly around waist",
+      "Front partner looks back toward partner or lens"
+    ],
+    "camera": {
+      "height": "chest",
+      "lens": "2x",
+      "orientation": "portrait"
+    },
+    "skeletons": [
+      {
+        "head": [
+          0.45,
+          0.22
+        ],
+        "nose": [
+          0.48,
+          0.18
+        ],
+        "neck": [
+          0.45,
+          0.3
+        ],
+        "left_shoulder": [
+          0.37,
+          0.34
+        ],
+        "right_shoulder": [
+          0.53,
+          0.34
+        ],
+        "left_elbow": [
+          0.36,
+          0.46
+        ],
+        "right_elbow": [
+          0.54,
+          0.46
+        ],
+        "left_wrist": [
+          0.44,
+          0.54
+        ],
+        "right_wrist": [
+          0.48,
+          0.54
+        ],
+        "left_hip": [
+          0.42,
+          0.56
+        ],
+        "right_hip": [
+          0.5,
+          0.56
+        ],
+        "left_knee": [
+          0.43,
+          0.73
+        ],
+        "right_knee": [
+          0.49,
+          0.73
+        ],
+        "left_ankle": [
+          0.44,
+          0.9
+        ],
+        "right_ankle": [
+          0.5,
+          0.9
+        ]
+      },
+      {
+        "head": [
+          0.56,
+          0.16
+        ],
+        "nose": [
+          0.52,
+          0.19
+        ],
+        "neck": [
+          0.56,
+          0.24
+        ],
+        "left_shoulder": [
+          0.49,
+          0.28
+        ],
+        "right_shoulder": [
+          0.64,
+          0.29
+        ],
+        "left_elbow": [
+          0.37,
+          0.44
+        ],
+        "right_elbow": [
+          0.63,
+          0.44
+        ],
+        "left_wrist": [
+          0.43,
+          0.54
+        ],
+        "right_wrist": [
+          0.49,
+          0.54
+        ],
+        "left_hip": [
+          0.52,
+          0.55
+        ],
+        "right_hip": [
+          0.61,
+          0.55
+        ],
+        "left_knee": [
+          0.54,
+          0.73
+        ],
+        "right_knee": [
+          0.6,
+          0.73
+        ],
+        "left_ankle": [
+          0.54,
+          0.9
+        ],
+        "right_ankle": [
+          0.6,
+          0.9
+        ],
+        "is_secondary": true
+      }
+    ],
+    "stance": "standing",
+    "needsProp": "none",
+    "framing": "half_body",
+    "spaceNeeded": "small",
+    "setting": "any",
+    "orientation": "portrait"
+  },
+  {
+    "id": "group_01",
+    "name": "Staggered line",
+    "category": "group",
+    "difficulty": "medium",
+    "people": 3,
+    "silhouette": "group_01",
+    "cues": [
+      "Stagger depth: front person closest, others stepped back",
+      "Keep hands varied (pockets, sides, crossed arms)",
+      "All three look directly down the barrel of the lens"
+    ],
+    "camera": {
+      "height": "waist",
+      "lens": "1x",
+      "orientation": "portrait"
+    },
+    "skeletons": [
+      {
+        "head": [
+          0.72,
+          0.17
+        ],
+        "nose": [
+          0.74,
+          0.13
+        ],
+        "neck": [
+          0.72,
+          0.27
+        ],
+        "left_shoulder": [
+          0.59,
+          0.31
+        ],
+        "right_shoulder": [
+          0.85,
+          0.3
+        ],
+        "left_elbow": [
+          0.56,
+          0.45
+        ],
+        "right_elbow": [
+          0.88,
+          0.44
+        ],
+        "left_wrist": [
+          0.62,
+          0.57
+        ],
+        "right_wrist": [
+          0.85,
+          0.56
+        ],
+        "left_hip": [
+          0.65,
+          0.58
+        ],
+        "right_hip": [
+          0.79,
+          0.58
+        ],
+        "left_knee": [
+          0.66,
+          0.77
+        ],
+        "right_knee": [
+          0.78,
+          0.77
+        ],
+        "left_ankle": [
+          0.66,
+          0.94
+        ],
+        "right_ankle": [
+          0.78,
+          0.94
+        ]
+      },
+      {
+        "head": [
+          0.46,
+          0.24
+        ],
+        "nose": [
+          0.48,
+          0.2
+        ],
+        "neck": [
+          0.46,
+          0.33
+        ],
+        "left_shoulder": [
+          0.36,
+          0.37
+        ],
+        "right_shoulder": [
+          0.56,
+          0.36
+        ],
+        "left_elbow": [
+          0.33,
+          0.48
+        ],
+        "right_elbow": [
+          0.59,
+          0.47
+        ],
+        "left_wrist": [
+          0.37,
+          0.58
+        ],
+        "right_wrist": [
+          0.56,
+          0.57
+        ],
+        "left_hip": [
+          0.4,
+          0.58
+        ],
+        "right_hip": [
+          0.51,
+          0.58
+        ],
+        "left_knee": [
+          0.41,
+          0.74
+        ],
+        "right_knee": [
+          0.5,
+          0.74
+        ],
+        "left_ankle": [
+          0.41,
+          0.88
+        ],
+        "right_ankle": [
+          0.5,
+          0.88
+        ]
+      },
+      {
+        "head": [
+          0.22,
+          0.32
+        ],
+        "nose": [
+          0.25,
+          0.29
+        ],
+        "neck": [
+          0.22,
+          0.39
+        ],
+        "left_shoulder": [
+          0.15,
+          0.42
+        ],
+        "right_shoulder": [
+          0.29,
+          0.41
+        ],
+        "left_elbow": [
+          0.13,
+          0.51
+        ],
+        "right_elbow": [
+          0.31,
+          0.5
+        ],
+        "left_wrist": [
+          0.16,
+          0.59
+        ],
+        "right_wrist": [
+          0.28,
+          0.58
+        ],
+        "left_hip": [
+          0.18,
+          0.58
+        ],
+        "right_hip": [
+          0.26,
+          0.58
+        ],
+        "left_knee": [
+          0.19,
+          0.7
+        ],
+        "right_knee": [
+          0.25,
+          0.7
+        ],
+        "left_ankle": [
+          0.19,
+          0.81
+        ],
+        "right_ankle": [
+          0.25,
+          0.81
+        ],
+        "is_secondary": true
+      }
+    ],
+    "stance": "standing",
+    "needsProp": "none",
+    "framing": "full_body",
+    "spaceNeeded": "large",
+    "setting": "any",
+    "orientation": "landscape"
+  },
+  {
+    "id": "group_02",
+    "name": "Triangle",
+    "category": "group",
+    "difficulty": "medium",
+    "people": 3,
+    "silhouette": "group_02",
+    "cues": [
+      "Center person stands or sits slightly elevated behind",
+      "Outer two frame the shot angled inward at 30°",
+      "Unify expressions with confident neutral gaze"
+    ],
+    "camera": {
+      "height": "chest",
+      "lens": "1x",
+      "orientation": "portrait"
+    },
+    "skeletons": [
+      {
+        "head": [
+          0.5,
+          0.14
+        ],
+        "nose": [
+          0.5,
+          0.1
+        ],
+        "neck": [
+          0.5,
+          0.22
+        ],
+        "left_shoulder": [
+          0.41,
+          0.26
+        ],
+        "right_shoulder": [
+          0.59,
+          0.26
+        ],
+        "left_elbow": [
+          0.38,
+          0.38
+        ],
+        "right_elbow": [
+          0.62,
+          0.38
+        ],
+        "left_wrist": [
+          0.42,
+          0.48
+        ],
+        "right_wrist": [
+          0.58,
+          0.48
+        ],
+        "left_hip": [
+          0.44,
+          0.5
+        ],
+        "right_hip": [
+          0.56,
+          0.5
+        ],
+        "left_knee": [
+          0.45,
+          0.67
+        ],
+        "right_knee": [
+          0.55,
+          0.67
+        ],
+        "left_ankle": [
+          0.46,
+          0.82
+        ],
+        "right_ankle": [
+          0.54,
+          0.82
+        ]
+      },
+      {
+        "head": [
+          0.28,
+          0.22
+        ],
+        "nose": [
+          0.32,
+          0.2
+        ],
+        "neck": [
+          0.28,
+          0.31
+        ],
+        "left_shoulder": [
+          0.2,
+          0.35
+        ],
+        "right_shoulder": [
+          0.37,
+          0.34
+        ],
+        "left_elbow": [
+          0.17,
+          0.47
+        ],
+        "right_elbow": [
+          0.39,
+          0.46
+        ],
+        "left_wrist": [
+          0.21,
+          0.58
+        ],
+        "right_wrist": [
+          0.36,
+          0.57
+        ],
+        "left_hip": [
+          0.23,
+          0.58
+        ],
+        "right_hip": [
+          0.33,
+          0.58
+        ],
+        "left_knee": [
+          0.24,
+          0.75
+        ],
+        "right_knee": [
+          0.33,
+          0.75
+        ],
+        "left_ankle": [
+          0.25,
+          0.92
+        ],
+        "right_ankle": [
+          0.33,
+          0.92
+        ]
+      },
+      {
+        "head": [
+          0.72,
+          0.22
+        ],
+        "nose": [
+          0.68,
+          0.2
+        ],
+        "neck": [
+          0.72,
+          0.31
+        ],
+        "left_shoulder": [
+          0.63,
+          0.34
+        ],
+        "right_shoulder": [
+          0.8,
+          0.35
+        ],
+        "left_elbow": [
+          0.61,
+          0.46
+        ],
+        "right_elbow": [
+          0.83,
+          0.47
+        ],
+        "left_wrist": [
+          0.64,
+          0.57
+        ],
+        "right_wrist": [
+          0.79,
+          0.58
+        ],
+        "left_hip": [
+          0.67,
+          0.58
+        ],
+        "right_hip": [
+          0.77,
+          0.58
+        ],
+        "left_knee": [
+          0.67,
+          0.75
+        ],
+        "right_knee": [
+          0.76,
+          0.75
+        ],
+        "left_ankle": [
+          0.67,
+          0.92
+        ],
+        "right_ankle": [
+          0.75,
+          0.92
+        ],
+        "is_secondary": true
+      }
+    ],
+    "stance": "standing",
+    "needsProp": "none",
+    "framing": "full_body",
+    "spaceNeeded": "large",
+    "setting": "outdoor",
+    "orientation": "landscape"
+  },
+  {
+    "id": "group_03",
+    "name": "Candid laugh",
+    "category": "group",
+    "difficulty": "hard",
+    "people": 3,
+    "silhouette": "group_03",
+    "cues": [
+      "Center person throws arms over friends' shoulders",
+      "Outer two turn inward laughing spontaneously",
+      "Shoot continuous bursts during real laughter"
+    ],
+    "camera": {
+      "height": "eye",
+      "lens": "2x",
+      "orientation": "portrait"
+    },
+    "skeletons": [
+      {
+        "head": [
+          0.5,
+          0.18
+        ],
+        "nose": [
+          0.52,
+          0.13
+        ],
+        "neck": [
+          0.5,
+          0.26
+        ],
+        "left_shoulder": [
+          0.41,
+          0.29
+        ],
+        "right_shoulder": [
+          0.59,
+          0.29
+        ],
+        "left_elbow": [
+          0.34,
+          0.34
+        ],
+        "right_elbow": [
+          0.66,
+          0.34
+        ],
+        "left_wrist": [
+          0.32,
+          0.3
+        ],
+        "right_wrist": [
+          0.68,
+          0.3
+        ],
+        "left_hip": [
+          0.44,
+          0.54
+        ],
+        "right_hip": [
+          0.56,
+          0.54
+        ],
+        "left_knee": [
+          0.45,
+          0.73
+        ],
+        "right_knee": [
+          0.55,
+          0.73
+        ],
+        "left_ankle": [
+          0.45,
+          0.92
+        ],
+        "right_ankle": [
+          0.55,
+          0.92
+        ]
+      },
+      {
+        "head": [
+          0.28,
+          0.22
+        ],
+        "nose": [
+          0.33,
+          0.21
+        ],
+        "neck": [
+          0.28,
+          0.3
+        ],
+        "left_shoulder": [
+          0.2,
+          0.34
+        ],
+        "right_shoulder": [
+          0.36,
+          0.33
+        ],
+        "left_elbow": [
+          0.18,
+          0.46
+        ],
+        "right_elbow": [
+          0.38,
+          0.45
+        ],
+        "left_wrist": [
+          0.22,
+          0.57
+        ],
+        "right_wrist": [
+          0.35,
+          0.54
+        ],
+        "left_hip": [
+          0.23,
+          0.56
+        ],
+        "right_hip": [
+          0.33,
+          0.56
+        ],
+        "left_knee": [
+          0.24,
+          0.74
+        ],
+        "right_knee": [
+          0.33,
+          0.74
+        ],
+        "left_ankle": [
+          0.25,
+          0.92
+        ],
+        "right_ankle": [
+          0.33,
+          0.92
+        ]
+      },
+      {
+        "head": [
+          0.72,
+          0.22
+        ],
+        "nose": [
+          0.67,
+          0.21
+        ],
+        "neck": [
+          0.72,
+          0.3
+        ],
+        "left_shoulder": [
+          0.64,
+          0.33
+        ],
+        "right_shoulder": [
+          0.8,
+          0.34
+        ],
+        "left_elbow": [
+          0.62,
+          0.45
+        ],
+        "right_elbow": [
+          0.82,
+          0.46
+        ],
+        "left_wrist": [
+          0.65,
+          0.54
+        ],
+        "right_wrist": [
+          0.78,
+          0.57
+        ],
+        "left_hip": [
+          0.67,
+          0.56
+        ],
+        "right_hip": [
+          0.77,
+          0.56
+        ],
+        "left_knee": [
+          0.67,
+          0.74
+        ],
+        "right_knee": [
+          0.76,
+          0.74
+        ],
+        "left_ankle": [
+          0.67,
+          0.92
+        ],
+        "right_ankle": [
+          0.75,
+          0.92
+        ],
+        "is_secondary": true
+      }
+    ],
+    "stance": "standing",
+    "needsProp": "none",
+    "framing": "full_body",
+    "spaceNeeded": "large",
+    "setting": "any",
+    "orientation": "landscape"
+  }
+]
